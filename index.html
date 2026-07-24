@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refrigeración Galván</title>
+
+<link rel="icon" type="image/png" href="img/logo.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+<header>
+    <div class="top">
+        <div class="logo">Refrigeración <span>Galván</span></div>
+
+        <div class="info">
+            <span>📞 (+54) 11 2352 5842</span>
+            <span>✉ eduardoluisglavan@hotmail.com</span>
+        </div>
+
+        <!-- BOTÓN CORREGIDO -->
+        <a class="btn" id="btnCotiza" target="_blank">
+            COTIZA AQUÍ
+        </a>
+    </div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#servicio">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="overlay"></div>
+
+    <div class="content">
+        <h1>Expertos en<br>Refrigeración Automotriz</h1>
+        <p>Venta de Repuestos y Servicio Especializado</p>
+        <a class="btn" href="#productos">VER MÁS</a>
+    </div>
+</section>
+
+<section class="features" id="servicios">
+    <div class="box">
+        <h3>Repuestos Automotrices</h3>
+        <p>Radiadores, condensadores y más</p>
+    </div>
+
+    <div class="box">
+        <h3>Servicio Técnico</h3>
+        <p>Reparación y mantenimiento</p>
+    </div>
+
+    <div class="box">
+        <h3>Atención Profesional</h3>
+        <p>Asesoría especializada</p>
+    </div>
+</section>
+
+<section class="productos" id="productos">
+    <h2>Nuestros Productos</h2>
+
+    <div class="grid">
+        <a href="radiadores.html" class="card">
+            <img src="img/radiador.jpg">
+            <p>Radiadores</p>
+        </a>
+
+        <a href="condensadores.html" class="card">
+            <img src="img/condensador.jpg">
+            <p>Condensadores</p>
+        </a>
+
+        <a href="electro.html" class="card">
+            <img src="img/electroventilador.jpg">
+            <p>Electroventiladores</p>
+        </a>
+
+        <a href="compresores.html" class="card">
+            <img src="img/compresor.jpg">
+            <p>Compresores</p>
+        </a>
+    </div>
+
+    <a class="btn center" href="productos.html">VER CATÁLOGO COMPLETO</a>
+</section>
+
+<section class="servicio" id="servicio">
+    <div class="texto">
+        <h2>Servicio de Refrigeración Automotriz</h2>
+        <ul>
+            <li>✔ Carga y recarga de gas refrigerante</li>
+            <li>✔ Diagnóstico y reparación de sistemas</li>
+            <li>✔ Limpieza y detección de fugas</li>
+            <li>✔ Más de 10 años de experiencia</li>
+            <li>✔ Atención personalizada</li>
+            <li>✔ Trabajamos con repuestos originales</li>
+        </ul>
+    </div>
+
+    <div class="img">
+        <img src="img/tecnico.jpg">
+    </div>
+</section>
+
+<section class="cta" id="contacto">
+    <h2>¿Necesitas una cotización?</h2>
+    <p>Contáctanos hoy mismo</p>
+
+    <!-- BOTÓN CORREGIDO -->
+    <a class="btn" id="btnCTA" target="_blank">
+        SOLICITA TU COTIZACIÓN
+    </a>
+</section>
+
+<section class="ubicacion">
+    <h2>📍 Nuestra ubicación</h2>
+    <p>Camarones 1827, C1416, Buenos Aires, Argentina</p>
+
+    <iframe 
+        src="https://www.google.com/maps?q=-34.6056543,-58.4672669&z=17&output=embed"
+        loading="lazy">
+    </iframe>
+</section>
+
+<footer>
+    <p>© 2026 CiGhUB</p>
+</footer>
+
+<!-- WHATSAPP FLOTANTE CORREGIDO -->
+<a id="btnWhatsapp" class="whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- SCRIPT -->
+<script>
+const mensaje = "Hola, quiero solicitar una cotización";
+
+// Generar link correctamente
+const url = "https://wa.me/5491123525842?text=" + encodeURIComponent(mensaje);
+
+// Aplicar a todos los botones
+document.getElementById("btnCotiza").href = url;
+document.getElementById("btnCTA").href = url;
+document.getElementById("btnWhatsapp").href = url;
+</script>
+
+</body>
+</html>

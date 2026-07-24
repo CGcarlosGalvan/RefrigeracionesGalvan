@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Producto - Refrigeración Galván</title>
+
+<link rel="icon" type="image/png" href="img/logo.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="estilo.css">
+
+<style>
+.producto-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.producto-container img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.producto-container h1 {
+    margin: 20px 0;
+}
+
+.producto-container p {
+    margin-bottom: 15px;
+}
+
+.precio {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0b3c66;
+    margin-bottom: 20px;
+}
+
+.btn-consultar {
+    display: inline-block;
+    background: #e63946;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="top">
+        <div class="logo">Refrigeración <span>Galván</span></div>
+
+        <div class="info">
+            <span>📞 (+54) 11 2352 5842</span>
+            <span>✉ eduardoluisgalvan@hotmail.com</span>
+        </div>
+
+        <a class="btn"
+           href="https://wa.me/5491125602951?text=Hola,%20quiero%20una%20cotización"
+           target="_blank">
+           COTIZA AQUÍ
+        </a>
+    </div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+    </nav>
+</header>
+
+<div class="producto-container" id="producto"></div>
+
+<footer>
+    <p>© 2026 CiGhUB</p>
+</footer>
+
+<script>
+fetch("productos.json")
+.then(res => res.json())
+.then(data => {
+
+    const params = new URLSearchParams(window.location.search);
+    const nombreProducto = params.get("producto");
+
+    const contenedor = document.getElementById("producto");
+
+    if (!nombreProducto) {
+        contenedor.innerHTML = "<h2>No se especificó ningún producto</h2>";
+        return;
+    }
+
+    // 🔥 NORMALIZADOR (LA CLAVE)
+    function normalizar(texto) {
+        return texto.toLowerCase().trim();
+    }
+
+    const producto = data.find(p =>
+        normalizar(p.nombre) === normalizar(nombreProducto)
+    );
+
+    if (!producto) {
+        contenedor.innerHTML = "<h2>Producto no encontrado</h2>";
+        return;
+    }
+
+    const linkActual = window.location.href;
+
+    contenedor.innerHTML = `
+        <img src="${producto.imagen}">
+        <h1>${producto.nombre}</h1>
+        <p>${producto.descripcion}</p>
+        <div class="precio">${producto.precio}</div>
+
+        <a class="btn-consultar"
+           href="https://wa.me/5491125602951?text=Hola,%20quiero%20consultar%20por%20${encodeURIComponent(producto.nombre)}%20-%20${encodeURIComponent(linkActual)}"
+           target="_blank">
+           Consultar por WhatsApp
+        </a>
+    `;
+})
+.catch(error => {
+    console.error("Error:", error);
+});
+</script>
+
+</body>
+</html>

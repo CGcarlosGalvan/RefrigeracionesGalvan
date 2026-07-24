@@ -1,0 +1,52 @@
+<script>
+fetch("productos.json")
+  .then(res => res.json())
+  .then(data => {
+
+    const contenedor = document.getElementById("listaProductos");
+    const buscador = document.getElementById("buscador");
+
+    let productos = data.filter(p => p.categoria === "condensadores");
+
+    function mostrarProductos(lista) {
+      contenedor.innerHTML = "";
+
+      lista.forEach(prod => {
+
+        const linkProducto = "producto.html?producto=" + encodeURIComponent(prod.nombre);
+
+        contenedor.innerHTML += `
+          <div class="item" onclick="window.location.href='${linkProducto}'" style="cursor:pointer;">
+            <img src="${prod.imagen}">
+            <h3>${prod.nombre}</h3>
+            <p>${prod.descripcion}</p>
+            <div class="precio">${prod.precio}</div>
+
+            <a class="btn-consultar"
+              onclick="event.stopPropagation()"
+              href="https://wa.me/5491125602951?text=Hola,%20quiero%20consultar%20por%20${encodeURIComponent(prod.nombre)}"
+              target="_blank">
+              Consultar
+            </a>
+          </div>
+        `;
+      });
+    }
+
+    mostrarProductos(productos);
+
+    buscador.addEventListener("keyup", () => {
+      const texto = buscador.value.toLowerCase();
+
+      const filtrados = productos.filter(p =>
+        p.nombre.toLowerCase().includes(texto)
+      );
+
+      mostrarProductos(filtrados);
+    });
+
+  })
+  .catch(error => {
+    console.error("Error cargando JSON:", error);
+  });
+</script>

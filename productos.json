@@ -1,0 +1,563 @@
+[
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Sanden SD7V16",
+    "descripcion": "Alta durabilidad, uso automotor general",
+    "precio": "$120.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Denso 10P15",
+    "descripcion": "Alta eficiencia para múltiples vehículos",
+    "precio": "$150.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Toyota Hilux 2016+",
+    "descripcion": "Compatible con motores 2.4 / 2.8",
+    "precio": "$180.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor VW Amarok Denso",
+    "descripcion": "Original 7SEU 7 pistones",
+    "precio": "$200.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Peugeot 308 / 408",
+    "descripcion": "Sistema Denso alta eficiencia",
+    "precio": "$160.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Renault Sandero",
+    "descripcion": "Modelos hasta 2013",
+    "precio": "$130.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Fiat Palio / Siena",
+    "descripcion": "Modelo RE8QC reacondicionado",
+    "precio": "$110.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Honda Civic",
+    "descripcion": "Tipo Denso 6PK",
+    "precio": "$170.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Ford Focus",
+    "descripcion": "Compatible con válvula variable",
+    "precio": "$155.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Peugeot 206 / 307",
+    "descripcion": "Sistema Sanden",
+    "precio": "$140.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Renault Kangoo",
+    "descripcion": "Motor 1.5 DCI",
+    "precio": "$135.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Citroën C4 Lounge",
+    "descripcion": "Alta performance para sedán",
+    "precio": "$175.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Mercedes Clase A",
+    "descripcion": "Modelo W168 original",
+    "precio": "$210.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Ford F100",
+    "descripcion": "Alta resistencia para utilitarios",
+    "precio": "$190.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Sanden 505",
+    "descripcion": "Modelo original alta calidad",
+    "precio": "$165.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Sanden SD508",
+    "descripcion": "Uso universal automotor",
+    "precio": "$145.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Sanden Megane",
+    "descripcion": "Modelo SD7V16 6PK",
+    "precio": "$150.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Volvo Camión",
+    "descripcion": "Tipo Sanden línea pesada",
+    "precio": "$250.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Universal Sanden 508",
+    "descripcion": "12V multiuso",
+    "precio": "$140.000",
+    "imagen": "img/compresor.jpg"
+  },
+  {
+    "categoria": "compresores",
+    "nombre": "Compresor Peugeot 208",
+    "descripcion": "Sistema original",
+    "precio": "$170.000",
+    "imagen": "img/compresor.jpg"
+  },
+
+  {
+  "categoria": "radiadores",
+  "nombre": "Radiador Ford Fiesta",
+  "descripcion": "Alta disipación de calor, excelente rendimiento",
+  "precio": "$90.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador VW Gol",
+  "descripcion": "Modelo estándar alta durabilidad",
+  "precio": "$85.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Chevrolet Corsa",
+  "descripcion": "Compatible con múltiples versiones",
+  "precio": "$88.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Peugeot 206",
+  "descripcion": "Sistema de enfriamiento eficiente",
+  "precio": "$92.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Peugeot 208",
+  "descripcion": "Alta calidad y durabilidad",
+  "precio": "$95.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Renault Clio",
+  "descripcion": "Excelente disipación térmica",
+  "precio": "$87.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Renault Kangoo",
+  "descripcion": "Modelo reforzado",
+  "precio": "$93.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Fiat Palio",
+  "descripcion": "Alta eficiencia",
+  "precio": "$86.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Fiat Siena",
+  "descripcion": "Compatible con motor 1.4 / 1.6",
+  "precio": "$89.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Ford Focus",
+  "descripcion": "Alta resistencia",
+  "precio": "$100.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Toyota Corolla",
+  "descripcion": "Sistema de alto rendimiento",
+  "precio": "$105.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Toyota Hilux",
+  "descripcion": "Alta capacidad para uso intensivo",
+  "precio": "$120.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador VW Amarok",
+  "descripcion": "Modelo reforzado para pickup",
+  "precio": "$125.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Chevrolet Onix",
+  "descripcion": "Alta eficiencia térmica",
+  "precio": "$95.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Citroën C3",
+  "descripcion": "Compatible con motor 1.6",
+  "precio": "$92.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Citroën C4",
+  "descripcion": "Sistema reforzado",
+  "precio": "$102.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Honda Civic",
+  "descripcion": "Alta calidad japonesa",
+  "precio": "$110.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Nissan Frontier",
+  "descripcion": "Uso intensivo y durabilidad",
+  "precio": "$115.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Ford Ranger",
+  "descripcion": "Alta capacidad de enfriamiento",
+  "precio": "$118.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "radiadores",
+  "nombre": "Radiador Universal",
+  "descripcion": "Aplicación múltiple",
+  "precio": "$80.000",
+  "imagen": "img/radiador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Universal 500x350",
+  "descripcion": "Modelo multiuso de alta eficiencia",
+  "precio": "$95.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Universal Flujo Paralelo",
+  "descripcion": "Excelente rendimiento térmico",
+  "precio": "$110.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Toyota Hilux 2016+",
+  "descripcion": "Alta capacidad para pickup",
+  "precio": "$170.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Toyota Corolla",
+  "descripcion": "Sistema Denso alta eficiencia",
+  "precio": "$160.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Toyota Etios",
+  "descripcion": "Compatible 2013 en adelante",
+  "precio": "$150.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador VW Gol Trend",
+  "descripcion": "Alta durabilidad",
+  "precio": "$140.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador VW Amarok",
+  "descripcion": "Modelo reforzado",
+  "precio": "$180.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Ford Fiesta",
+  "descripcion": "Alta eficiencia térmica",
+  "precio": "$135.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Ford Focus",
+  "descripcion": "Sistema optimizado",
+  "precio": "$150.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Chevrolet Corsa",
+  "descripcion": "Modelo estándar",
+  "precio": "$130.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Chevrolet Onix",
+  "descripcion": "Alta eficiencia",
+  "precio": "$145.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Peugeot 206",
+  "descripcion": "Sistema compacto",
+  "precio": "$140.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Peugeot 308",
+  "descripcion": "Alta performance",
+  "precio": "$155.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Renault Clio",
+  "descripcion": "Alta eficiencia",
+  "precio": "$135.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Renault Kangoo",
+  "descripcion": "Uso intensivo",
+  "precio": "$145.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Fiat Palio",
+  "descripcion": "Alta durabilidad",
+  "precio": "$130.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Fiat Siena",
+  "descripcion": "Modelo estándar",
+  "precio": "$135.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Honda Civic",
+  "descripcion": "Alta calidad japonesa",
+  "precio": "$165.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Nissan Frontier",
+  "descripcion": "Alta resistencia",
+  "precio": "$175.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "condensadores",
+  "nombre": "Condensador Universal Grande",
+  "descripcion": "Aplicación múltiple",
+  "precio": "$120.000",
+  "imagen": "img/condensador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Universal 12”",
+  "descripcion": "Ideal para múltiples aplicaciones",
+  "precio": "$85.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Universal 14”",
+  "descripcion": "Mayor caudal de aire",
+  "precio": "$95.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Universal 16”",
+  "descripcion": "Alta potencia de ventilación",
+  "precio": "$110.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Toyota Corolla",
+  "descripcion": "Alta eficiencia original",
+  "precio": "$140.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Toyota Hilux",
+  "descripcion": "Uso intensivo",
+  "precio": "$160.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador VW Gol Trend",
+  "descripcion": "Modelo estándar",
+  "precio": "$120.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador VW Amarok",
+  "descripcion": "Alta potencia",
+  "precio": "$170.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Ford Fiesta",
+  "descripcion": "Eficiencia térmica",
+  "precio": "$125.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Ford Focus",
+  "descripcion": "Sistema completo",
+  "precio": "$140.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Chevrolet Corsa",
+  "descripcion": "Modelo económico",
+  "precio": "$115.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Chevrolet Onix",
+  "descripcion": "Alta eficiencia",
+  "precio": "$135.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Peugeot 206",
+  "descripcion": "Sistema compacto",
+  "precio": "$125.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Peugeot 308",
+  "descripcion": "Alta performance",
+  "precio": "$145.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Renault Clio",
+  "descripcion": "Uso diario",
+  "precio": "$120.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Renault Kangoo",
+  "descripcion": "Trabajo intensivo",
+  "precio": "$130.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Fiat Palio",
+  "descripcion": "Alta durabilidad",
+  "precio": "$115.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Fiat Siena",
+  "descripcion": "Modelo estándar",
+  "precio": "$120.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Honda Civic",
+  "descripcion": "Alta calidad japonesa",
+  "precio": "$150.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Nissan Frontier",
+  "descripcion": "Alta resistencia",
+  "precio": "$165.000",
+  "imagen": "img/electroventilador.jpg"
+},
+{
+  "categoria": "electroventiladores",
+  "nombre": "Electroventilador Universal Doble",
+  "descripcion": "Máximo flujo de aire",
+  "precio": "$140.000",
+  "imagen": "img/electroventilador.jpg"
+}
+]

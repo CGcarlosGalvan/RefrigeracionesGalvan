@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b3c66;
+    color: white;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #ff3b3b;
+}
+
+.info span {
+    margin: 0 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #f4f4f4;
+    padding: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 500px;
+    background: url('img/engine.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.content {
+    position: relative;
+    color: white;
+    max-width: 500px;
+}
+
+.content h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.content p {
+    margin-bottom: 20px;
+}
+
+/* BOTONES */
+.btn {
+    background: #e63946;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.center {
+    display: block;
+    margin: 30px auto 0;
+    width: fit-content;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    background: #f5f7fa;
+}
+
+/* PRODUCTOS */
+.productos {
+    text-align: center;
+    padding: 50px;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s;
+    width: 200px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+}
+
+/* SERVICIO */
+.servicio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background: #0b3c66;
+    color: white;
+    gap: 40px;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(#0b3c66, #082c4d);
+    color: white;
+}
+
+.cta h2 {
+    margin-bottom: 10px;
+}
+
+.cta p {
+    margin-bottom: 30px;
+}
+
+.cta .btn {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* UBICACIÓN */
+.ubicacion {
+    padding: 40px 20px;
+    text-align: center;
+    background: #f5f7fa;
+}
+
+.ubicacion iframe {
+    width: 100%;
+    max-width: 900px;
+    height: 350px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #111;
+    color: white;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.whatsapp i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .features, .servicio {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE GENERAL */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .top {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .info {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /* HERO */
+    .hero {
+        height: 400px;
+        padding: 20px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .content h1 {
+        font-size: 28px;
+    }
+
+    /* FEATURES */
+    .features {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* PRODUCTOS GRID */
+    .grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card img {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    /* BOTÓN CATÁLOGO */
+    .center {
+        display: block;
+        margin: 20px auto;
+    }
+
+    /* SERVICIO */
+    .servicio {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    /* UBICACIÓN */
+    .ubicacion iframe {
+        height: 250px;
+    }
+
+    /* LISTA PRODUCTOS (OTRAS PÁGINAS) */
+    .lista-productos {
+        padding: 20px;
+    }
+
+    .item {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* BUSCADOR */
+    .buscador-container {
+        justify-content: center;
+        padding: 15px;
+    }
+
+    #buscador {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* WHATSAPP */
+    .whatsapp {
+        width: 55px;
+        height: 55px;
+        font-size: 24px;
+    }
+
+.producto:target {
+    border: 2px solid #e63946;
+    transform: scale(1.05);
+}
+
+/* PRODUCTO DESTACADO */
+.destacado {
+    border: 2px solid #e63946;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+}

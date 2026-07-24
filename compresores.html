@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compresores - Refrigeración Galván</title>
+
+<link rel="icon" type="image/png" href="img/logo.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="estilo.css">
+
+<style>
+.buscador-container {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 40px;
+}
+
+#buscador {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.lista-productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 40px;
+    justify-content: center;
+}
+
+.item {
+    width: 220px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.item img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.precio {
+    font-weight: 700;
+    color: #0b3c66;
+    margin-bottom: 10px;
+}
+
+.btn-consultar {
+    display: inline-block;
+    background: #e63946;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    padding: 40px 20px 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="top">
+        <div class="logo">Refrigeración <span>Galván</span></div>
+
+        <div class="info">
+            <span>📞 (+54) 11 2352 5842</span>
+            <span>✉ eduardoluisglavan@hotmail.com</span>
+        </div>
+
+        <a class="btn" id="btnCotiza" target="_blank">COTIZA AQUÍ</a>
+    </div>
+
+    <nav>
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#productos">Productos</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#servicio">Nosotros</a>
+        <a href="index.html#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="titulo-seccion">
+    <h1>Compresores</h1>
+</section>
+
+<div class="buscador-container">
+    <input type="text" id="buscador" placeholder="Buscar compresor...">
+</div>
+
+<div class="lista-productos" id="listaProductos"></div>
+
+<footer>
+    <p>© 2026 CiGhUB</p>
+</footer>
+
+<a id="btnWhatsapp" class="whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+fetch("productos.json")
+  .then(res => res.json())
+  .then(data => {
+
+    const contenedor = document.getElementById("listaProductos");
+    const buscador = document.getElementById("buscador");
+
+    let productos = data.filter(p => p.categoria === "compresores");
+
+    function mostrarProductos(lista) {
+      contenedor.innerHTML = "";
+
+      lista.forEach(prod => {
+
+        const urlProducto = "producto.html?producto=" + encodeURIComponent(prod.nombre);
+
+        contenedor.innerHTML += `
+          <div class="item" onclick="window.location.href='${urlProducto}'">
+            <img src="${prod.imagen}">
+            <h3>${prod.nombre}</h3>
+            <p>${prod.descripcion}</p>
+            <div class="precio">${prod.precio}</div>
+
+            <a class="btn-consultar"
+              onclick="event.stopPropagation()"
+              href="https://wa.me/5491125602951?text=Hola,%20quiero%20consultar%20por%20${encodeURIComponent(prod.nombre)}"
+              target="_blank">
+              Consultar
+            </a>
+          </div>
+        `;
+      });
+    }
+
+    mostrarProductos(productos);
+
+    buscador.addEventListener("keyup", () => {
+      const texto = buscador.value.toLowerCase();
+
+      const filtrados = productos.filter(p =>
+        p.nombre.toLowerCase().includes(texto)
+      );
+
+      mostrarProductos(filtrados);
+    });
+
+  });
+
+// BOTONES
+const mensaje = "Hola, quiero solicitar una cotización";
+const url = "https://wa.me/5491125602951?text=" + encodeURIComponent(mensaje);
+
+document.getElementById("btnCotiza").href = url;
+document.getElementById("btnWhatsapp").href = url;
+
+</script>
+
+</body>
+</html>
